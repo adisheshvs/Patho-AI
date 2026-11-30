@@ -1,0 +1,25 @@
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Dataset files
+data/
+datasets/
+*.parquet
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+venv/
+.venv/
+
+# Temporary files
+*.log
+.DS_Store
